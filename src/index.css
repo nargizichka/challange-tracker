@@ -1,0 +1,15 @@
+/* Sahifa height ni to'liq qoplash */
+html, body, #root {
+    min-height: 100vh;
+}
+
+/* Background gradient yoki rang */
+body {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    background-attachment: fixed;
+}
+
+/* Yoki oddiy qora background */
+body {
+    background-color: #0f172a;
+}
