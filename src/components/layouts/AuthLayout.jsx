@@ -1,8 +1,8 @@
 
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
-import Sidebar from '../feature/Sidebar';
-import TopBar from '../feature/TopBar';
+import Sidebar from '../feature/Sidebar.jsx';
+import TopBar from '../feature/Topbar.jsx';
 
 
 export default function AuthLayout({ children }) {
